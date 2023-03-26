@@ -1,4 +1,4 @@
- - Mau jalan-jalan ke Lombok tapi bingung mau kemana? Coba deh cek paket tour Lombok 3 hari 2 malam yang bisa kamu nikmati bersama teman atau keluarga. Selama tiga hari, kamu bakal diajak menjelajahi keindahan alam Lombok yang belum tentu bisa kamu dapatkan di tempat lain.
+Mau jalan-jalan ke Lombok tapi bingung mau kemana? Coba deh cek paket tour Lombok 3 hari 2 malam yang bisa kamu nikmati bersama teman atau keluarga. Selama tiga hari, kamu bakal diajak menjelajahi keindahan alam Lombok yang belum tentu bisa kamu dapatkan di tempat lain.
 
 Hari pertama, kamu akan diajak ke objek wisata yang berada di wilayah Sembalun. Kamu bisa menikmati pemandangan perbukitan yang hijau dengan hawa sejuk yang menyegarkan. Selanjutnya, kamu akan diajak menuju Air Terjun Tiu Kelep yang terkenal dengan airnya yang jernih dan menyegarkan. Kamu juga bisa mencoba berendam di kolam yang terdapat di bawah air terjun.
 
